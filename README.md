@@ -9,7 +9,7 @@ Portfolio of **Rohan Yadav** — AI/ML Data Scientist, Software Engineer, and Vi
 - **GitHub:** https://github.com/thisrohann
 - **Résumé (PDF):** [`site/data/rohan-yadav-resume.pdf`](site/data/rohan-yadav-resume.pdf)
 
-![The room](media/snapshots/26-web-moody-lights-low.jpg)
+![Rohan's 3D desk](media/rohan-desk.png)
 
 ## About & Résumé Snapshot
 
