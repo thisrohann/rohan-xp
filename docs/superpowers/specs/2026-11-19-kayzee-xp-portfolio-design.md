@@ -1,6 +1,6 @@
 # Kayzee XP — 3D portfolio desktop · Design
 
-Date: 2026-11-19 · Owner: Kshitiz Mittal ("Kayzee") · Project folder: `~/skill/kayzee-xp`
+Date: 2026-11-19 · Owner: Rohan Yadav ("Rohan") · Project folder: `~/skill/rohan-xp`
 
 ## 1. Intent
 
@@ -132,7 +132,7 @@ C. **Everything in WebGL** (windows as textured meshes). Most 3D, but kills ifra
 1. **Boot** (~2.5 s, click/any key skips): black screen, original 3D four-pane flag logo
    (voxel, slowly turning, glossy), "Kayzee xp" wordmark, tagline, XP-style marching
    progress bar. Doubles as the asset loader.
-2. **Login:** blue Luna welcome screen, 3D tile for "Kshitiz Mittal" with avatar and
+2. **Login:** blue Luna welcome screen, 3D tile for "Rohan Yadav" with avatar and
    role line; click to log in → original startup chime → desktop fades/zooms in.
 3. **Desktop:** icons arranged in an XP-like left column (floating in 3D over the
    grass), Recycle Bin on the grass bottom-right, taskbar at the bottom. A Notepad
@@ -165,7 +165,7 @@ C. **Everything in WebGL** (windows as textured meshes). Most 3D, but kills ifra
 highlight stats (VP DkIT Students' Union; co-founded Canopy Coffee (+48% avg daily sales
 in month two) and Sharpz Studio (doubled bookings); presented research to a national
 panel), skills chips, links (LinkedIn, Contact, Résumé). Content source: master CV
-`~/skill/cv/Kshitiz_Mittal_CV.tex`. Only CV-confirmed facts; no phone, no visa info.
+`~/skill/cv/rohan_yadav_CV.tex`. Only CV-confirmed facts; no phone, no visa info.
 
 **My Resume** — document-viewer window (toolbar: Zoom, Save/Download, Print, Contact
 Me), showing the CV rendered as a styled HTML page built from structured data (from the
