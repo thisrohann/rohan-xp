@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<defs>
+  <linearGradient id="wall" x2="1" y2="1"><stop stop-color="#343f58"/><stop offset="1" stop-color="#171e30"/></linearGradient>
+  <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#bc8059"/><stop offset="1" stop-color="#654134"/></linearGradient>
+  <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#142c40"/><stop offset="1" stop-color="#0b1726"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#ffc58a" stop-opacity=".36"/><stop offset="1" stop-color="#ffc58a" stop-opacity="0"/></radialGradient>
+  <linearGradient id="art" x2="1" y2="1"><stop stop-color="#edab78"/><stop offset=".5" stop-color="#b26069"/><stop offset="1" stop-color="#514a83"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a8b7d2" stroke-opacity=".08"/></pattern>
+  <pattern id="keys" width="19" height="13" patternUnits="userSpaceOnUse"><rect x="2" y="2" width="15" height="9" rx="2" fill="#40495a" stroke="#697589" stroke-width=".7"/></pattern>
+  <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<path fill="url(#wall)" d="M0 0h800v560H0z"/><path fill="url(#grid)" d="M0 0h800v420H0z"/>
+<ellipse cx="645" cy="208" rx="240" ry="220" fill="url(#light)"/>
+<path d="M0 388h800v172H0z" fill="#1a1c29"/>
+<!-- framed design studies -->
+<g stroke="#101624" stroke-width="9">
+  <rect x="51" y="55" width="131" height="170" rx="3" fill="#e0b38a"/>
+  <rect x="198" y="78" width="102" height="133" rx="3" fill="#414d6a"/>
+</g>
+<path d="M60 64h113v152H60z" fill="url(#art)"/>
+<circle cx="122" cy="112" r="31" fill="#f7c99a"/>
+<path d="M60 178l45-51 68 65v24H60z" fill="#55527c"/>
+<path d="M207 88h84v114h-84z" fill="#344766"/>
+<path d="M215 175l28-66 39 66z" fill="#e2a775"/><circle cx="254" cy="145" r="15" fill="#8c7193"/>
+<!-- shelf and books -->
+<path d="M477 55h268v12H477z" fill="#765342"/><path d="M491 67h8v18h-8zm223 0h8v18h-8z" fill="#282636"/>
+<g stroke="#202637" stroke-width="2"><rect x="506" y="14" width="17" height="41" rx="2" fill="#bd795c"/><rect x="526" y="8" width="19" height="47" rx="2" fill="#7385a8"/><rect x="548" y="19" width="14" height="36" rx="2" fill="#c5a071"/><path d="M570 19l14-4 11 40h-16z" fill="#667b86"/></g>
+<path d="M666 32h35l-5 23h-25z" fill="#ad775e"/>
+<g fill="#648e83"><ellipse cx="681" cy="23" rx="8" ry="22" transform="rotate(-32 681 23)"/><ellipse cx="694" cy="19" rx="7" ry="21" transform="rotate(30 694 19)"/></g>
+<!-- desk -->
+<ellipse cx="399" cy="471" rx="370" ry="35" fill="#090e19" opacity=".65" filter="url(#shadow)"/>
+<path d="M55 402h687l58 54H0z" fill="url(#wood)"/>
+<path d="M0 456h800v18H0z" fill="#674638"/><path d="M48 474h23l-8 86H40zm682 0h23l8 86h-23z" fill="#3b3034"/>
+<path d="M28 438h732M91 416h625" stroke="#e2a37a" opacity=".25" fill="none"/>
+<!-- monitor -->
+<path d="M373 339h51l7 60h-65z" fill="#30394a"/><path d="M345 396h110l12 10H333z" fill="#202a39"/>
+<rect x="251" y="121" width="298" height="228" rx="13" fill="#101725" stroke="#677388" stroke-width="3"/>
+<rect x="263" y="133" width="274" height="196" rx="5" fill="url(#screen)"/>
+<path d="M263 153h274" stroke="#41566c"/>
+<g fill="#e5a476"><circle cx="275" cy="143" r="3"/><circle cx="286" cy="143" r="3" fill="#d1b777"/><circle cx="297" cy="143" r="3" fill="#83b4a5"/></g>
+<g font-family="monospace" font-size="12">
+<text x="276" y="176" fill="#7894ad">studio.py</text>
+<text x="276" y="202" fill="#f0ae80">class Studio:</text>
+<text x="290" y="221" fill="#8bc9c1">focus = "AI"</text>
+<text x="290" y="240" fill="#a7b9e9">build(project)</text>
+<text x="290" y="259" fill="#8bc9c1">iterate()</text>
+</g>
+<path d="M276 284h235m-235 10h166m-166 10h198" stroke="#4b6379" stroke-width="3" stroke-linecap="round"/>
+<circle cx="400" cy="339" r="3" fill="#eab17d"/>
+<!-- keyboard and mouse -->
+<path d="M242 411h286l25 30H217z" fill="#242c3b" stroke="#667082" stroke-width="2"/>
+<path d="M246 414h277l18 21H230z" fill="url(#keys)"/>
+<ellipse cx="585" cy="426" rx="17" ry="11" fill="#343e50" stroke="#778195"/>
+<!-- lamp -->
+<path d="M692 399l-17-76 34-68" stroke="#292a39" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M679 248q27-26 54 7l-49 23z" fill="#be8564" stroke="#754b3d" stroke-width="3"/>
+<ellipse cx="709" cy="262" rx="27" ry="5" transform="rotate(-24 709 262)" fill="#ffd09a"/>
+<ellipse cx="693" cy="400" rx="35" ry="8" fill="#302d38"/>
+<!-- camera -->
+<rect x="75" y="376" width="86" height="39" rx="6" fill="#222b38" stroke="#657287" stroke-width="2"/>
+<path d="M91 376l6-10h27l7 10" fill="#343e4e"/><circle cx="118" cy="397" r="19" fill="#566578"/><circle cx="118" cy="397" r="13" fill="#17283b"/><circle cx="114" cy="392" r="5" fill="#608d9b"/>
+<path d="M178 382h28l-5 27h-18z" fill="#c48d6d"/>
+<g fill="#6b9b8b"><ellipse cx="190" cy="375" rx="7" ry="19" transform="rotate(-28 190 375)"/><ellipse cx="199" cy="370" rx="6" ry="19" transform="rotate(26 199 370)"/></g>
+<!-- editing display -->
+<g transform="translate(568 341) rotate(5)">
+  <rect width="99" height="57" rx="4" fill="#111b29" stroke="#738198" stroke-width="2"/>
+  <rect x="5" y="5" width="89" height="47" rx="1" fill="#243348"/>
+  <rect x="9" y="9" width="31" height="19" fill="#637b91"/>
+  <path d="M11 25l9-11 16 11z" fill="#d4a184"/>
+  <path d="M47 12h39m-39 5h29m-29 5h35" stroke="#728499" stroke-width="2"/>
+  <path d="M9 34h25m3 0h24m3 0h24" stroke="#8bbab5" stroke-width="4"/>
+  <path d="M9 42h43m3 0h33" stroke="#b88bad" stroke-width="4"/>
+  <path d="M48 30v19" stroke="#f1b57f"/>
+</g>
+</svg>

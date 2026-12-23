@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+<defs><linearGradient id="b"><stop stop-color="#1e284a"/><stop offset="1" stop-color="#435c91"/></linearGradient></defs>
+<path fill="url(#b)" d="M0 0h600v240H0z"/>
+<g fill="none" stroke="#a3bcea" opacity=".35"><circle cx="455" cy="120" r="92"/><circle cx="455" cy="120" r="72"/><circle cx="455" cy="120" r="52"/></g>
+<path d="M440 75h30v30h30v30h-30v30h-30v-30h-30v-30h30z" fill="#acd5df"/>
+<text x="35" y="105" fill="#f0f4ff" font-family="system-ui,sans-serif" font-weight="700" font-size="55">MediHub</text>
+<text x="38" y="139" fill="#bdccef" font-family="system-ui,sans-serif" font-size="14" letter-spacing="3">HEALTHCARE AI</text>
+</svg>

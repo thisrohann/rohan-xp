@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768" viewBox="0 0 1024 768">
+  <defs>
+    <linearGradient id="title" x2="0" y2="1">
+      <stop stop-color="#66a5ff"/><stop offset=".45" stop-color="#2875ed"/>
+      <stop offset=".5" stop-color="#1250cb"/><stop offset="1" stop-color="#2964d8"/>
+    </linearGradient>
+    <linearGradient id="body" x2="0" y2="1"><stop stop-color="#f7f4e7"/><stop offset="1" stop-color="#e6e0ce"/></linearGradient>
+  </defs>
+  <rect x="204" y="207" width="616" height="215" rx="12" fill="#00369d"/>
+  <rect x="208" y="210" width="608" height="207" rx="9" fill="#4a90ff" stroke="#082e87" stroke-width="2"/>
+  <rect x="214" y="216" width="596" height="196" rx="4" fill="url(#title)" stroke="#1746b1"/>
+  <path d="M216 243h592v167H216z" fill="url(#body)" stroke="#1746b1"/>
+  <g font-family="Tahoma,Arial,sans-serif">
+    <rect x="220" y="222" width="16" height="16" rx="2" fill="#e3efff" stroke="#1550bb"/>
+    <text x="223" y="234" font-size="11" font-weight="bold" fill="#1c50ab">R</text>
+    <text x="243" y="235" font-size="14" font-weight="bold" fill="white">Welcome to Rohan XP</text>
+    <g stroke="#17469d" fill="#74a9ff">
+      <rect x="736" y="220" width="21" height="21" rx="2"/><rect x="760" y="220" width="21" height="21" rx="2"/>
+    </g>
+    <path d="M742 235h9M765 225h11v10h-11z" fill="none" stroke="white" stroke-width="2"/>
+    <rect x="784" y="220" width="21" height="21" rx="2" fill="#e45d3d" stroke="#ffcfab"/>
+    <path d="m790 225 9 10m0-10-9 10" stroke="white" stroke-width="2"/>
+    <g transform="translate(235 265)">
+      <path d="M0 0h26l11 10v39H0z" fill="#fff" stroke="#50719a" stroke-width="2"/>
+      <path d="M26 0v11h11" fill="#a1c5f4" stroke="#50719a"/>
+      <path d="M5 19h25M5 25h26M5 31h26M5 37h20M5 43h22" stroke="#5482bd" stroke-width="2"/>
+    </g>
+    <text x="290" y="282" font-size="16" fill="#1d2738">Hi, I'm Rohan — AI/ML and software engineering.</text>
+    <text x="290" y="304" font-size="16" fill="#1d2738">Want to see my résumé?</text>
+    <text x="290" y="332" font-size="13" font-weight="bold" fill="#26344c">Rohan Yadav</text>
+    <text x="290" y="350" font-size="12" fill="#485776">AI/ML Data Scientist · Software Engineer</text>
+    <rect x="234" y="375" width="13" height="13" fill="#fff" stroke="#8092a9"/>
+    <path d="m236 381 3 4 7-9" fill="none" stroke="#319137" stroke-width="2"/>
+    <text x="253" y="386" font-size="12" fill="#283549">Show this at startup</text>
+    <g fill="#f8f4e7" stroke="#5077ac">
+      <rect x="545" y="369" width="112" height="25" rx="2"/>
+      <rect x="665" y="369" width="125" height="25" rx="2"/>
+    </g>
+    <text x="560" y="386" font-size="12" fill="#1f3452">Open résumé</text>
+    <text x="675" y="386" font-size="12" fill="#1f3452">Show me projects</text>
+    <rect x="590" y="658" width="290" height="52" rx="5" fill="#fff7d5" stroke="#637596"/>
+    <circle cx="608" cy="674" r="8" fill="#3475d7"/>
+    <text x="606" y="678" font-size="11" font-weight="bold" fill="white">i</text>
+    <text x="622" y="677" font-size="12" font-weight="bold" fill="#273d60">Welcome to Rohan XP</text>
+    <text x="622" y="696" font-size="12" fill="#394967">Open My Resume to see my CV.</text>
+    <rect x="135" y="734" width="231" height="30" rx="3" fill="#2360c9" stroke="#17469b"/>
+    <text x="147" y="754" font-size="13" fill="white">Welcome to Rohan XP</text>
+  </g>
+</svg>

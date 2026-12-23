@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+<defs><linearGradient id="b"><stop stop-color="#172f32"/><stop offset="1" stop-color="#356b59"/></linearGradient></defs>
+<path fill="url(#b)" d="M0 0h600v240H0z"/>
+<g fill="none" stroke="#8abda4" opacity=".4"><path d="M250 240Q380 10 600 60M300 240Q410 40 600 92M360 240Q450 75 600 125M420 240Q500 110 600 160M480 240Q540 155 600 200"/></g>
+<circle cx="450" cy="80" r="49" fill="#b8d7a2" opacity=".9"/>
+<path d="M350 200q-6-90 79-115-2 73-79 115" fill="#7db897"/><path d="M350 200l59-88" stroke="#244b40" stroke-width="3"/>
+<text x="35" y="105" fill="#eff8e8" font-family="system-ui,sans-serif" font-weight="700" font-size="55">Ira</text>
+<text x="38" y="139" fill="#b9d5c4" font-family="system-ui,sans-serif" font-size="14" letter-spacing="3">AGRICULTURE AI</text>
+</svg>
