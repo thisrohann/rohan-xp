@@ -443,7 +443,7 @@ const radio = createRadio({ say: (m) => toast(m) });
 const ACT = {
   computer: { tip: COARSE ? 'Tap to power on' : 'Power on the computer', run: () => enter(false) },
   boombox: { tip: () => (radio.on ? 'Turn the radio off' : 'Turn the radio on'), run: () => { if (!radio.toggle()) toast('Radio off.'); hover = null; } },
-  lanyard: { tip: 'Students’ Union: see my résumé', run: () => enter(false, { id: 'resume' }) },
+  lanyard: { tip: 'Rohan Yadav ID: see my résumé', run: () => enter(false, { id: 'resume' }) },
   note0: { tip: 'Get in touch', run: () => enter(false, { id: 'contact' }) },
   note1: { tip: 'call mum', run: () => toast('Done. She says hi.') },
   mags: { tip: 'See my projects', run: () => enter(false, { id: 'projects' }) },

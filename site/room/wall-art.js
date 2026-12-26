@@ -21,6 +21,25 @@ export function createWallArt(THREE, meta) {
   const texture = new THREE.CanvasTexture(canvas);
   texture.colorSpace = THREE.SRGBColorSpace;
   texture.anisotropy = 8;
+
+  // Draw Rohan Yadav's badge face into cell (0, 2) of the 4x3 atlas (GLSL cell (0, 0)).
+  const drawLanyardBadge = () => {
+    const ox = 0, oy = 1024, s = 512;
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(ox, oy, s, s);
+    ctx.fillStyle = '#1b2b4b';
+    ctx.fillRect(ox + 44, oy + 76, s - 88, 12);
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillStyle = '#162442';
+    ctx.font = '800 108px Tahoma, Verdana, sans-serif';
+    ctx.fillText('ROHAN', ox + s / 2, oy + 206);
+    ctx.fillText('YADAV', ox + s / 2, oy + 324);
+    ctx.fillStyle = '#40537a';
+    ctx.font = '700 36px Tahoma, Verdana, sans-serif';
+    ctx.fillText('PORTFOLIO', ox + s / 2, oy + 422);
+  };
+
   const ready = { value: 0 };
   const loaded = Promise.all(slots.map(([, name], i) => new Promise((resolve) => {
     const image = new Image();
@@ -32,6 +51,7 @@ export function createWallArt(THREE, meta) {
     image.src = '/room/art/' + name + '.jpg';
   }))).then((ok) => {
     if (ok.every(Boolean)) {
+      drawLanyardBadge();
       texture.needsUpdate = true;
       ready.value = 1;
     }
@@ -56,7 +76,7 @@ export function createWallArt(THREE, meta) {
     return 'float keep = 0.0;';
   };
 
-  const shader = slots.map(([slot], i) => {
+  const wallShader = slots.map(([slot], i) => {
     const bounds = meta.hot[slot];
     if (!bounds) return '';
     const [lo, hi] = bounds;
@@ -79,7 +99,23 @@ export function createWallArt(THREE, meta) {
     ].join('\n');
   }).join('\n');
 
-  // 3D poster overlay planes used while the push-in/out film plays (occluded by depthOnly room meshes).
+  const lanyardShader = `{
+    vec3 lc = vW - vec3(-0.245000, 0.940000, -0.323000);
+    float lx = dot(lc, vec3(0.992809, -0.119712, 0.0));
+    float ly = dot(lc, vec3(0.119712, 0.992809, 0.0));
+    vec2 q = vec2((lx + 0.023500) / 0.047000, (ly + 0.028000) / 0.053000);
+    if (vW.z > -0.3250 && vW.z < -0.3160 && n.z > -0.25 && q.x > -0.02 && q.x < 1.02 && q.y > -0.02 && q.y < 1.02) {
+      float edge = smoothstep(-0.02, 0.06, min(min(q.x, q.y), min(1.0 - q.x, 1.0 - q.y)));
+      vec2 uv = clamp(q, 0.004, 0.996) / vec2(4.0, 3.0);
+      vec3 ink = texture2D(tArt, uv).rgb;
+      vec3 paper = mix(vec3(0.033, 0.012, 0.004), vec3(0.503, 0.328, 0.184), uHasOff > 0.5 ? uLamp : 1.0);
+      col = mix(col, paper * ink, edge * uArtReady);
+    }
+  }`;
+
+  const shader = wallShader + '\n' + lanyardShader;
+
+  // 3D poster + lanyard overlay planes used while the push-in/out film plays (occluded by depthOnly room meshes).
   const group = new THREE.Group();
   group.visible = false;
   slots.forEach(([slot], i) => {
@@ -115,6 +151,30 @@ export function createWallArt(THREE, meta) {
     mesh.renderOrder = 2;
     group.add(mesh);
   });
+
+  {
+    const geo = new THREE.PlaneGeometry(0.047, 0.053);
+    const mat = new THREE.ShaderMaterial({
+      uniforms: { tArt: { value: texture }, uArtReady: ready },
+      vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+      fragmentShader: `
+        uniform sampler2D tArt; uniform float uArtReady;
+        varying vec2 vUv;
+        void main(){
+          float edge = smoothstep(0.0, 0.06, min(min(vUv.x, vUv.y), min(1.0 - vUv.x, 1.0 - vUv.y)));
+          vec3 ink = texture2D(tArt, clamp(vUv, 0.004, 0.996) / vec2(4.0, 3.0)).rgb;
+          float a = edge * uArtReady;
+          if (a < 0.01) discard;
+          gl_FragColor = vec4(vec3(0.503, 0.328, 0.184) * ink, a);
+        }`,
+      transparent: true, depthTest: true, depthWrite: false, toneMapped: false,
+    });
+    const mesh = new THREE.Mesh(geo, mat);
+    mesh.position.set(-0.24518, 0.93851, -0.3205);
+    mesh.rotation.z = -0.12;
+    mesh.renderOrder = 2;
+    group.add(mesh);
+  }
 
   return { texture, ready, shader, loaded, group };
 }
