@@ -116,3 +116,9 @@ Stage-by-stage renders of the 3D room are archived in [`media/snapshots`](media/
 |---|---|---|
 | ![](media/snapshots/01-blockout.jpg) Blockout | ![](media/snapshots/05-fixes-and-real-materials.jpg) Real materials | ![](media/snapshots/13-moodier-final-look.jpg) Golden hour |
 | ![](media/snapshots/25-moody-tuned.jpg) Dusk, lights lowered | ![](media/snapshots/28-web-lamp-switched-off.jpg) Lamp off | ![](media/snapshots/27-web-live-site-exact-fit.jpg) Live site on the glass |
+
+## Credits
+
+- **Original Concept, 3D Room & Desktop Architecture:** Based on [`kayzee-xp`](https://github.com/lefotugrapher/kayzee-xp) by **Kshitiz "Kayzee" Mittal** (originally designed and directed by Kayzee and built with Claude Code; live original at [kayzee-room.vercel.app/room](https://kayzee-room.vercel.app/room)).
+- **Customization & Portfolio Content:** **Rohan Yadav** — résumé, AI/ML & software engineering case studies (Ira, MediHub), Portfolio Studio pages, custom wall art projection, photography, graphic design, and videos.
+- **Core Tech:** [Three.js](https://threejs.org/) (`r187`), [Draco](https://google.github.io/draco/), Blender (Cycles), and Vercel.
